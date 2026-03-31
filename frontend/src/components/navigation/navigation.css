@@ -1,0 +1,119 @@
+/* ── Header ── */
+.navMenu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 20px;
+  height: 56px;
+  background-color: #161616;
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navLogo {
+  margin-right: auto;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.avatar {
+  border-radius: 50%;
+  border: 3px solid #bb000e;
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.welcomeMsg {
+  margin-right: 16px;
+  font-size: 14px;
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #bb000e;
+  cursor: pointer;
+  font-size: 14px;
+  background: none;
+  border: none;
+  font-family: 'Roboto', sans-serif;
+  padding: 0;
+}
+
+.logoutBtn:hover {
+  color: #e31c25;
+}
+
+/* ── Sidebar ── */
+.dashboardMenu {
+  background-color: #bb000e;
+  width: 56px;
+  min-height: calc(100vh - 56px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: width 0.25s ease;
+  flex-shrink: 0;
+}
+
+.dashboardMenu.expanded {
+  width: 220px;
+}
+
+.dashboardList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dashboardList li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: background-color 0.15s;
+}
+
+.dashboardList li:hover,
+.dashboardList li.activeNav {
+  background-color: #e31c25;
+}
+
+.navLabel {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.dashboardMenu.expanded .navLabel {
+  opacity: 1;
+}
+
+/* ── Activity panel ── */
+.activityPanel {
+  margin-top: 20px;
+  padding: 0 8px;
+  overflow: hidden;
+}
+
+.activityTitle {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-bottom: 8px;
+  text-decoration: underline;
+}
