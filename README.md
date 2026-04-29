@@ -2,7 +2,7 @@
 
 Full-stack movie tracker built for the Holberton School React project.
 
-## Features
+# Features
 
 - JWT authentication (`login` / `register`)
 - Advanced movie search with filters and sorting
@@ -10,12 +10,12 @@ Full-stack movie tracker built for the Holberton School React project.
 - Watch later list
 - Recent activity sidebar
 
-## Tech Stack
+# Tech Stack
 
 - **Frontend:** React 18, Vite, React Router, Axios, Font Awesome
 - **Backend:** Express, PostgreSQL, Sequelize, Docker Compose
 
-## Project Structure
+# Project Structure
 
 ```text
 holbertonschool-cinema-guru/
@@ -23,9 +23,9 @@ holbertonschool-cinema-guru/
 └── frontend/
 ```
 
-## Run the project
+# Run the project
 
-### 1. Start the backend
+# 1. Start the backend
 
 ```bash
 cd backend
@@ -34,7 +34,7 @@ docker compose up --build
 
 Backend URL: `http://localhost:8000`
 
-### 2. Start the frontend
+# 2. Start the frontend
 
 ```bash
 cd frontend
@@ -44,6 +44,6 @@ yarn dev
 
 Frontend URL: `http://localhost:3000`
 
-## Submission note
+# Submission note
 
 This project is ready for **manual QA review** after verifying the UI flows locally.
